@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#080807" />
+  <meta name="description" content="ÉLVAR — precision, shaped by time. Discover a new expression of luxury watchmaking." />
+  <title>ÉLVAR — Time, Refined</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="site-header" id="top">
+    <a class="wordmark" href="#top" aria-label="ÉLVAR home">ÉLVAR<span>®</span></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#collection" data-en="Collection" data-ar="المجموعة">Collection</a>
+      <a href="#craft" data-en="Craftsmanship" data-ar="الحرفية">Craftsmanship</a>
+      <a href="#story" data-en="Our story" data-ar="قصتنا">Our story</a>
+    </nav>
+    <div class="header-actions">
+      <button class="lang-switch" id="langSwitch" type="button" aria-label="Switch language">عربي</button>
+      <a class="header-cta" href="#collection" data-en="Explore watches" data-ar="اكتشف الساعات">Explore watches</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" type="button"><i></i><i></i></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow reveal" data-en="THE ART OF EVERY SECOND" data-ar="فنّ كل ثانية">THE ART OF EVERY SECOND</p>
+        <h1 class="reveal"><span data-en="Time," data-ar="الوقت،">Time,</span><br><em data-en="refined." data-ar="بإتقان.">refined.</em></h1>
+        <p class="hero-description reveal" data-en="A quieter kind of luxury. Designed with intention, crafted to stay with you." data-ar="فخامة هادئة بتفاصيل مقصودة. صُممت بعناية لترافقك مع كل لحظة.">A quieter kind of luxury. Designed with intention, crafted to stay with you.</p>
+        <div class="hero-actions reveal">
+          <a class="button button-gold" href="#collection"><span data-en="Discover the collection" data-ar="اكتشف المجموعة">Discover the collection</span><b>↗</b></a>
+          <a class="text-link" href="#craft" data-en="The ÉLVAR standard" data-ar="معايير ÉLVAR">The ÉLVAR standard</a>
+        </div>
+      </div>
+      <div class="hero-stage">
+        <div class="stage-glow"></div>
+        <div class="stage-ring ring-one"></div><div class="stage-ring ring-two"></div>
+        <div id="watch3d" class="watch-canvas" aria-label="Interactive 3D gold watch"></div>
+        <div class="stage-caption"><span>01 / 03</span><span data-en="THE SIGNATURE" data-ar="التصميم المميّز">THE SIGNATURE</span></div>
+        <div class="vertical-note" data-en="SWISS-INSPIRED DESIGN · EST. 2026" data-ar="تصميم مستوحى من سويسرا · ٢٠٢٦">SWISS-INSPIRED DESIGN · EST. 2026</div>
+      </div>
+      <a class="scroll-cue" href="#collection"><span data-en="SCROLL TO EXPLORE" data-ar="مرّر للاستكشاف">SCROLL TO EXPLORE</span><i></i></a>
+    </section>
+
+    <section class="intro-band" id="story">
+      <p class="eyebrow" data-en="BEYOND THE MOMENT" data-ar="أبعد من اللحظة">BEYOND THE MOMENT</p>
+      <p class="statement" data-en="Not made to follow time.<br><em>Made to make it yours.</em>" data-ar="لم تُصنع لملاحقة الوقت،<br><em>بل لتجعل كل لحظة لك.</em>">Not made to follow time.<br><em>Made to make it yours.</em></p>
+      <span class="intro-index">É / 001</span>
+    </section>
+
+    <section class="collection section-pad" id="collection">
+      <div class="section-heading">
+        <div><p class="eyebrow" data-en="CURATED FOR THE PRESENT" data-ar="اختيرت للحاضر">CURATED FOR THE PRESENT</p><h2 data-en="The collection" data-ar="المجموعة">The collection</h2></div>
+        <p data-en="Distinct forms. One unmistakable point of view." data-ar="تصميمات مختلفة، ورؤية واحدة لا تخطئها العين.">Distinct forms. One unmistakable point of view.</p>
+      </div>
+      <div class="product-grid">
+        <article class="product-card">
+          <a class="product-image" href="#craft"><img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=1100&q=88" alt="Gold luxury wristwatch on a dark background"><span class="product-number">01</span><span class="image-arrow">↗</span></a>
+          <div class="product-meta"><div><h3>ÉLVAR No. 01</h3><p data-en="The signature · Gold / Onyx" data-ar="التوقيع · ذهبي / أونيكس">The signature · Gold / Onyx</p></div><span class="product-price">$890</span></div>
+        </article>
+        <article class="product-card">
+          <a class="product-image" href="#craft"><img src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=1100&q=88" alt="Minimal luxury wristwatch detail"><span class="product-number">02</span><span class="image-arrow">↗</span></a>
+          <div class="product-meta"><div><h3>ÉLVAR Atelier</h3><p data-en="The essential · Steel / Black" data-ar="الأساسي · فضي / أسود">The essential · Steel / Black</p></div><span class="product-price">$760</span></div>
+        </article>
+        <article class="product-card">
+          <a class="product-image" href="#craft"><img src="https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=1100&q=88" alt="Classic watch with refined detailing"><span class="product-number">03</span><span class="image-arrow">↗</span></a>
+          <div class="product-meta"><div><h3>ÉLVAR No. 03</h3><p data-en="The evening · Gold / Midnight" data-ar="المساء · ذهبي / ليلي">The evening · Gold / Midnight</p></div><span class="product-price">$1,090</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="craft" id="craft">
+      <div class="craft-image"><img src="https://images.unsplash.com/photo-1434056886845-dac89ffe9b56?auto=format&fit=crop&w=1600&q=88" alt="Close-up of a finely crafted watch"></div>
+      <div class="craft-copy">
+        <p class="eyebrow" data-en="MADE OF MEANING" data-ar="تفاصيل لها معنى">MADE OF MEANING</p>
+        <h2 data-en="Precision is<br><em>felt, not flaunted.</em>" data-ar="الدقة تُحَسّ،<br><em>ولا تحتاج لاستعراض.</em>">Precision is<br><em>felt, not flaunted.</em></h2>
+        <p data-en="Every contour, surface and proportion has a purpose. ÉLVAR brings together considered design and enduring materials for a watch that feels personal from the first glance." data-ar="لكل انحناءة وسطح ونسبة هدف. تجمع ÉLVAR بين التصميم المدروس والخامات التي تدوم، لتقدم ساعة تشعر أنها تخصك من النظرة الأولى.">Every contour, surface and proportion has a purpose. ÉLVAR brings together considered design and enduring materials for a watch that feels personal from the first glance.</p>
+        <a class="text-link" href="#story" data-en="Discover our philosophy ↗" data-ar="اكتشف فلسفتنا ↗">Discover our philosophy ↗</a>
+      </div>
+    </section>
+
+    <section class="manifesto section-pad">
+      <p class="eyebrow" data-en="A STUDY IN CONTRAST" data-ar="دراسة في التباين">A STUDY IN CONTRAST</p>
+      <h2 data-en="Quiet presence.<br><em>Lasting impression.</em>" data-ar="حضور هادئ.<br><em>وأثر لا يُنسى.</em>">Quiet presence.<br><em>Lasting impression.</em></h2>
+      <div class="manifesto-bottom"><span>ÉLVAR / 2026</span><span data-en="DESIGNED TO ENDURE" data-ar="صُممت لتدوم">DESIGNED TO ENDURE</span></div>
+    </section>
+
+    <section class="newsletter">
+      <div><p class="eyebrow" data-en="THE ÉLVAR JOURNAL" data-ar="مجلة ÉLVAR">THE ÉLVAR JOURNAL</p><h2 data-en="A moment, well spent." data-ar="لحظة تستحق أن تُعاش.">A moment, well spent.</h2></div>
+      <form id="newsletterForm"><label class="sr-only" for="email">Email address</label><input id="email" type="email" required placeholder="Your email address"><button type="submit" aria-label="Subscribe">↗</button><p id="formMessage" class="form-message"></p></form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="wordmark" href="#top">ÉLVAR<span>®</span></a>
+    <p data-en="An independent study of time and design." data-ar="رؤية مستقلة للوقت والتصميم.">An independent study of time and design.</p>
+    <div class="footer-bottom"><span>© 2026 ÉLVAR. CONCEPT BRAND.</span><a href="#top" data-en="BACK TO TOP ↑" data-ar="للأعلى ↑">BACK TO TOP ↑</a></div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
